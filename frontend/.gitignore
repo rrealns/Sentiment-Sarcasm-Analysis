@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+sentiment-sarcasm-env/
+venv/
+.env/
+
+# Datasets
+*.csv
+*.zip
+*.tar.gz
+
+# ML / Torch
+*.pt
+*.pth
+
+# Node
+node_modules/
+frontend/node_modules/
+
+# Cache
+.cache/
